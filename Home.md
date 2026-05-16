@@ -18,4 +18,4 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 - [ARMbianm8c](https://github.com/roterodamus/armbianm8c) (Operating System for the R36S/H game console running only M8C based on Armbian)  
 - [M8C 1.7.8 for ArkOs2.0](https://github.com/miotislucifugis/m8c_arkOs_4.0)  
 - [How to slice drumloops on M8 tracker](https://www.youtube.com/watch?v=pkkZmnVqLEg)
-- [Jack 3.5mm to 5pin MIDI DIN cable standards](https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables) - **Do not follow this article if you want Type B!**
+- [Jack 3.5mm to 5pin MIDI DIN cable standards](https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables)
