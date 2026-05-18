@@ -19,3 +19,23 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 - [M8C 1.7.8 for ArkOs2.0](https://github.com/miotislucifugis/m8c_arkOs_4.0)  
 - [How to slice drumloops on M8 tracker](https://www.youtube.com/watch?v=pkkZmnVqLEg)
 - [Jack 3.5mm to 5pin MIDI DIN cable standards](https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables)
+
+## MIDI IN/OUT & External Synth Support
+One of the known limitations of the public Dirtywave M8 Headless release is the lack of native MIDI functionality.
+
+Although the original Dirtywave M8 Tracker hardware supports MIDI, the publicly released M8 Headless version for PJRC Teensy 4.1 does not provide working native MIDI IN/OUT support.
+This also affects onboard USB MIDI host functionality, which remains disabled in the public build.
+
+The original creator of M8, Tim Lamb, intentionally restricted these features in the public headless release.
+
+Fortunately, there is a reliable workaround.
+
+Using a programmable CME H4MIDI WC MIDI/WIDI host interface makes it possible to integrate M8 Headless with external MIDI hardware, including synthesizers, grooveboxes, MIDI controllers and sequencers.
+
+This setup effectively restores practical MIDI connectivity for M8 Headless running on the R36 retro gaming console.
+
+****Important notes****
+* * Native MIDI support is still blocked in the public M8 Headless build
+* * The workaround relies on external MIDI host hardware
+* * Some advanced MIDI features may require custom routing/configuration inside CME tools
+
