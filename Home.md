@@ -34,8 +34,14 @@ Using a programmable CME H4MIDI WC MIDI/WIDI host interface makes it possible to
 
 This setup effectively restores practical MIDI connectivity for M8 Headless running on the R36 retro gaming console.
 
-****Important notes****
+**Important notes**
 * Native MIDI support is still blocked in the public M8 Headless build
 * The workaround relies on external MIDI host hardware
 * Some advanced MIDI features may require custom routing/configuration inside CME tools
+
+**Hardware used in this guide**
+* R36 retro gaming console
+* M8 Headless (Teensy 4.1 with flashed M8 Headless firmware)
+* CME H4MIDI WC (be sure youare using H (host) version not U)
+* USB hub (optional, depending on setup)
 
