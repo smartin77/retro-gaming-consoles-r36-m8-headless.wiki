@@ -138,7 +138,6 @@ After configuring internal routing inside the CME HxMIDI Tools application, you 
 The script can be found directly inside the M8 menu in ArkOS.
 
 midi_connect creates the required ALSA MIDI routing between:
-
 * M8 Headless
 * Teensy 4.1
 * CME H4MIDI
