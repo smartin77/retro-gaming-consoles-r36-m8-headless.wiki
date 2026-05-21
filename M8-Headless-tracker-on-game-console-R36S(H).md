@@ -46,7 +46,7 @@ The diagram below shows the most basic working MIDI setup for running M8 Headles
 
 ![M8Headless MIDI basic wiring diagram](https://github.com/smartin77/m8-headless-on-r36-game-consoles/blob/main/images/M8Headless-MIDI-basic.png)
 
-### Connection Overview
+## Connection Overview
 **1. R36S/H → USB Hub**
 
 Connect the USB-C/OTG port of the R36S/H to a simple USB hub.
@@ -102,7 +102,7 @@ Power polarity:
 
 The H4MIDI will not work correctly without external power.
 
-### Setup
+## Setup
 
 For this setup I am using:
 
