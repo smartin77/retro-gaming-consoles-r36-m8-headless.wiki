@@ -87,3 +87,16 @@ This allows MIDI communication between:
 * external MIDI hardware
 * USB MIDI devices
 * wireless WIDI devices
+
+**4. Powering H4MIDI (Mandatory)**
+
+The CME H4MIDI must be externally powered using:
+
+9V-1A DC power adapter
+
+Power polarity:
+
+* Positive (+) outside
+* Negative (-) inside
+
+The H4MIDI will not work correctly without external power.
