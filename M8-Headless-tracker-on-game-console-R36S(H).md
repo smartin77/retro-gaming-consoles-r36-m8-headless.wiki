@@ -61,3 +61,29 @@ The R36S/H acts as:
 * audio output device
 
 Internal M8 synth engines and samples are played back through the R36S/H audio output (3.5mm TRS jack).
+
+**2. Teensy 4.1 → USB Hub**
+
+The flashed Teensy 4.1 board running:
+
+* M8 Headless firmware
+* Teensy 4.1 firmware
+
+is connected directly to the USB hub.
+
+The Teensy board is the actual M8 hardware host running the tracker engine.
+
+**3. CME H4MIDI → USB Hub**
+
+The CME H4MIDI is connected from its:
+
+USB-C device port
+to:
+USB-A port of the USB hub
+
+This allows MIDI communication between:
+
+* M8 Headless
+* external MIDI hardware
+* USB MIDI devices
+* wireless WIDI devices
