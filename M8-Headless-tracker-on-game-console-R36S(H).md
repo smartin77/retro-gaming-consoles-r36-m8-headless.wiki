@@ -78,9 +78,9 @@ The Teensy board is the actual M8 hardware host running the tracker engine.
 
 The CME H4MIDI is connected from its:
 
-USB-C device port
-to:
-USB-A port of the USB hub
+USB-C device port\
+to:\
+USB-A port of the USB hub\
 
 This allows MIDI communication between:
 
