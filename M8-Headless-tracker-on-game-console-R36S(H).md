@@ -53,6 +53,7 @@ Connect the USB-C/OTG port of the R36S/H to a simple USB hub.
 
 _**Important:**_
 > _Use the USB-C/OTG connector only._
+
 > _The second USB-C connector on the R36S/H is used only for charging/power._
 
 The R36S/H acts as:
