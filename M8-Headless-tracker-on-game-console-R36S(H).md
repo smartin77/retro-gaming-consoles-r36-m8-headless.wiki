@@ -123,3 +123,6 @@ faster switching between applications
 ability to use helper scripts and custom routing
 
 One very important advantage is the ability to use the midi_connect script.
+
+### CME H4MIDI physical MIDI OUT1 and OUT2 routing
+![H4MIDI physical MIDI OUT1 and OUT2 routing](https://github.com/smartin77/m8-headless-on-r36-game-consoles/blob/main/images/H4MIDI-OUT1-2-routing.png)
