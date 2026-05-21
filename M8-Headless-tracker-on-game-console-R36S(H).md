@@ -42,4 +42,23 @@ This setup effectively restores practical MIDI connectivity for M8 Headless runn
 * USB hub (optional, depending on setup)
 
 ## Basic MIDI wiring diagram
+The diagram below shows the most basic working MIDI setup for running M8 Headless on the R36S/H handheld console using a CME H4MIDI interface.
+
 ![M8Headless MIDI basic wiring diagram](https://github.com/smartin77/m8-headless-on-r36-game-consoles/blob/main/images/M8Headless-MIDI-basic.png)
+
+### Connection Overview
+**1. R36S/H → USB Hub**
+
+Connect the USB-C/OTG port of the R36S/H to a simple USB hub.
+
+_**Important:**_
+_Use the USB-C/OTG connector only._
+_The second USB-C connector on the R36S/H is used only for charging/power._
+
+The R36S/H acts as:
+
+display
+controls/input device
+audio output device
+
+Internal M8 synth engines and samples are played back through the R36S/H audio output (3.5mm TRS jack).
