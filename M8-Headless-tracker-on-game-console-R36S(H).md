@@ -56,9 +56,8 @@ _Use the USB-C/OTG connector only._
 _The second USB-C connector on the R36S/H is used only for charging/power._
 
 The R36S/H acts as:
-
-display
-controls/input device
-audio output device
+* display
+* controls/input device
+* audio output device
 
 Internal M8 synth engines and samples are played back through the R36S/H audio output (3.5mm TRS jack).
