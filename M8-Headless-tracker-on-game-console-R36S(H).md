@@ -106,10 +106,10 @@ The H4MIDI will not work correctly without external power.
 
 For this setup I am using:
 
-[m8c_arkOs_4.0 (M8C 1.7.8 for ArkOS 2.0)](https://github.com/miotislucifugis/m8c_arkOs_4.0?utm_source=chatgpt.com)
-[Teensy 4.1 running M8 Headless firmware](https://github.com/Dirtywave/M8HeadlessFirmware/tree/main/Releases)
-CME H4MIDI WC
-ArkOS 2.0 on R36S/H
+* [m8c_arkOs_4.0 (M8C 1.7.8 for ArkOS 2.0)](https://github.com/miotislucifugis/m8c_arkOs_4.0?utm_source=chatgpt.com)
+* [Teensy 4.1 running M8 Headless firmware](https://github.com/Dirtywave/M8HeadlessFirmware/tree/main/Releases)
+* [CME H4MIDI WC](https://www.cme-pro.com/support/#tools)
+* [ArkOS 2.0 on R36S/H](https://github.com/christianhaitian/arkos)
 
 This approach is different from the standalone bootable M8 Headless images.
 
