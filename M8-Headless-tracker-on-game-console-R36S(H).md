@@ -101,3 +101,26 @@ Power polarity:
 * Negative (-) inside
 
 The H4MIDI will not work correctly without external power.
+
+### Setup
+
+For this setup I am using:
+
+[m8c_arkOs_4.0 (M8C 1.7.8 for ArkOS 2.0)](https://github.com/miotislucifugis/m8c_arkOs_4.0?utm_source=chatgpt.com)
+[Teensy 4.1 running M8 Headless firmware](https://github.com/Dirtywave/M8HeadlessFirmware/tree/main/Releases)
+CME H4MIDI WC
+ArkOS 2.0 on R36S/H
+
+This approach is different from the standalone bootable M8 Headless images.
+
+Instead of booting directly into M8 Headless, M8C runs as a normal application inside ArkOS.
+This provides several advantages:
+
+M8 Tracker can coexist with games and emulators
+no dedicated SD card image required
+easier file management
+easier updates
+faster switching between applications
+ability to use helper scripts and custom routing
+
+One very important advantage is the ability to use the midi_connect script.
