@@ -58,12 +58,7 @@ Internal M8 synth engines and samples are played back through the R36S/H audio o
 
 **2. Teensy 4.1 → USB Hub**
 
-The flashed Teensy 4.1 board running:
-
-* M8 Headless firmware
-* Teensy 4.1 firmware
-
-is connected directly to the USB hub.
+The flashed Teensy 4.1 board running M8 Headless firmware is connected directly to the USB hub.
 
 The Teensy board is the actual M8 hardware host running the tracker engine.
 
