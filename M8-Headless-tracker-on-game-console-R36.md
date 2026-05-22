@@ -132,7 +132,7 @@ Without running this script, M8 Headless will not recognize the H4MIDI as an ava
 
 The script only needs to be started once after booting the system.
 
-###Using External MIDI Hardware Inside M8 Headless
+### Using External MIDI Hardware Inside M8 Headless
 After starting `midi_connect` and launching M8 from the M8 folder, external MIDI devices can be controlled directly from M8 Headless.
 
 1. Create a new instrument
