@@ -41,8 +41,8 @@ This setup effectively restores practical MIDI connectivity for M8 Headless runn
 * CME H4MIDI WC (be sure youare using H (host) version not U) + 9V-1A DC adaptor to power up the device
 * USB hub (optional, depending on setup)
 
-## Basic MIDI wiring diagram
-The diagram below shows the most basic working MIDI setup for running M8 Headless on the R36S/H handheld console using a CME H4MIDI interface.
+## Basic wiring diagram to use MIDI
+The diagram below shows the most basic working setup for running M8 Headless on the R36S/H handheld console using a CME H4MIDI interface to use with MIDI hardware.
 
 ![M8Headless MIDI basic wiring diagram](https://github.com/smartin77/m8-headless-on-r36-game-consoles/blob/main/images/M8Headless-MIDI-basic.png)
 
