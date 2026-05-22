@@ -30,10 +30,10 @@ This setup effectively restores practical MIDI connectivity for M8 Headless runn
 * Some advanced MIDI features may require custom routing/configuration inside CME tools
 
 **Hardware used in this guide**
-* R36 retro gaming console
+* R36 retro gaming console runing ArkOS
 * M8 Headless (Teensy 4.1 with flashed M8 Headless firmware)
 * CME H4MIDI WC (be sure you are using H-host version not U) + 9V-1A DC adaptor to power up the device
-* USB hub (optional, depending on setup)
+* USB hub (its powering is optional, depending on setup)
 
 ## Basic wiring diagram to use MIDI
 The diagram below shows the most basic working setup for running M8 Headless on the R36S/H handheld console using a CME H4MIDI interface to use with MIDI hardware.
