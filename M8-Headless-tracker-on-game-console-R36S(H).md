@@ -1,6 +1,9 @@
 This guide explains how to run M8 Headless on the R36S/H retro handheld using a Teensy 4.1 and CME H4MIDI interface with working external MIDI IN/OUT support.\
 Since I own an Boyhom R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
 
+This project is not intended to replace the original Dirtywave M8 hardware.\
+It is mainly an experimental and affordable way to explore the M8 workflow using commonly available hardware.
+
 ## Useful Links
 - 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8HeadlessFirmware)  
 - 📕 [M8 Headless Setup](https://github.com/Dirtywave/M8Docs/blob/main/docs/M8HeadlessSetup.md)  
