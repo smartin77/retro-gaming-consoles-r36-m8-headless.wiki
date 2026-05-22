@@ -1,4 +1,4 @@
-This project is a guide how to install Dirtywave M8 Headless tracker on R36H and R36S handheld retro consoles.  
+This guide explains how to run M8 Headless on the R36S/H retro handheld using a Teensy 4.1 and CME H4MIDI interface with working external MIDI IN/OUT support.\
 Since I own an Boyhom R36H and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way.
 
 ## Useful Links
