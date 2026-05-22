@@ -7,7 +7,7 @@ It is mainly an experimental and affordable way to explore the M8 workflow using
 ## MIDI IN/OUT & External Synth Support
 One of the known limitations of the public Dirtywave M8 Headless release is the lack of native MIDI functionality.
 
-Although the original Dirtywave M8 Tracker hardware supports MIDI, the publicly released M8 Headless version for PJRC Teensy 4.1 does not provide working native MIDI IN/OUT support.
+Although the original Dirtywave M8 hardware supports MIDI, the publicly released M8 Headless version for PJRC Teensy 4.1 does not provide working native MIDI IN/OUT support.
 This also affects onboard USB MIDI host functionality, which remains disabled in the public build.
 
 The original creator of M8, Tim Lamb, intentionally restricted these features in the public headless release.
@@ -15,6 +15,12 @@ The original creator of M8, Tim Lamb, intentionally restricted these features in
 Fortunately, there is a reliable workaround.
 
 Using a programmable CME H4MIDI WC MIDI/WIDI host interface makes it possible to integrate M8 Headless with external MIDI hardware, including synthesizers, grooveboxes, MIDI controllers and sequencers.
+
+H4MIDI is currently one of the few compact devices capable of acting simultaneously as:
+* USB MIDI host
+* USB ↔ DIN bridge
+* programmable MIDI router
+* WIDI/Bluetooth MIDI interface
 
 This setup effectively restores practical MIDI connectivity for M8 Headless running on the R36 retro gaming console.
 
