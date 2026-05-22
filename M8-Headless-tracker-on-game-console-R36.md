@@ -132,6 +132,27 @@ Without running this script, M8 Headless will not recognize the H4MIDI as an ava
 
 The script only needs to be started once after booting the system.
 
+###Using External MIDI Hardware Inside M8 Headless
+After starting `midi_connect` and launching M8 from the M8 folder, external MIDI devices can be controlled directly from M8 Headless.
+
+1. Create a new instrument
+2. Set instrument type to: MIDI OUT
+3. Inside the MIDI OUT instrument configuration, set: PORT → 02USB
+ > Do not use: 01MIDI\
+ > Because the CME H4MIDI is connected and recognized as a USB MIDI device/interface, all MIDI communication is routed through the USB MIDI port.
+
+After selecting 02USB, M8 Headless can transmit:
+
+notes
+MIDI CC
+clock
+transport
+program changes
+
+to external MIDI hardware connected through the H4MIDI interface.
+
+Different external devices can be controlled independently by assigning different MIDI channels inside M8 instrument settings.
+
 ## Useful Links
 - 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8HeadlessFirmware)  
 - 📕 [M8 Headless Setup](https://github.com/Dirtywave/M8Docs/blob/main/docs/M8HeadlessSetup.md)  
