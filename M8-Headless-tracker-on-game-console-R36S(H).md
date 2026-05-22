@@ -4,21 +4,6 @@ Since I own an Boyhom R36H and have gone through the process of updating, config
 This project is not intended to replace the original Dirtywave M8 hardware.\
 It is mainly an experimental and affordable way to explore the M8 workflow using commonly available hardware.
 
-## Useful Links
-- 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8HeadlessFirmware)  
-- 📕 [M8 Headless Setup](https://github.com/Dirtywave/M8Docs/blob/main/docs/M8HeadlessSetup.md)  
-- 🏭 [Teensy® 4.1 Development Board](https://www.pjrc.com/store/teensy41.html)  
-- 🛒 [Buy Teensy® 4.1 Development Board (from Slovakia)](https://www.elecom.sk/sparkfun-teensy-4-1-2/)  
-- 📚 [Teensy® MIDI Library](https://www.pjrc.com/teensy/td_libs_MIDI.html)  
-- [TyTools](https://github.com/Koromix/tytools/releases)  
-- [Rufus](https://rufus.ie)  
-- [Laamaa m8c Headless Display](https://github.com/laamaa/m8c)  
-- [Web based M8 Headless Display](https://m8.run)  
-- [ARMbianm8c](https://github.com/roterodamus/armbianm8c) (Operating System for the R36S/H game console running only M8C based on Armbian)  
-- [M8C 1.7.8 for ArkOs2.0](https://github.com/miotislucifugis/m8c_arkOs_4.0)  
-- [How to slice drumloops on M8 tracker](https://www.youtube.com/watch?v=pkkZmnVqLEg)
-- [Jack 3.5mm to 5pin MIDI DIN cable standards](https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables)
-
 ## MIDI IN/OUT & External Synth Support
 One of the known limitations of the public Dirtywave M8 Headless release is the lack of native MIDI functionality.
 
@@ -148,6 +133,21 @@ midi_connect creates the required ALSA MIDI routing between:
 Without running this script, M8 Headless will not recognize the H4MIDI as an available USB MIDI host/interface, and external MIDI communication will not work properly.
 
 The script only needs to be started once after booting the system.
+
+## Useful Links
+- 🎵 [Dirtywave M8 Headless Tracker Project](https://github.com/Dirtywave/M8HeadlessFirmware)  
+- 📕 [M8 Headless Setup](https://github.com/Dirtywave/M8Docs/blob/main/docs/M8HeadlessSetup.md)  
+- 🏭 [Teensy® 4.1 Development Board](https://www.pjrc.com/store/teensy41.html)  
+- 🛒 [Buy Teensy® 4.1 Development Board (from Slovakia)](https://www.elecom.sk/sparkfun-teensy-4-1-2/)  
+- 📚 [Teensy® MIDI Library](https://www.pjrc.com/teensy/td_libs_MIDI.html)  
+- [TyTools](https://github.com/Koromix/tytools/releases)  
+- [Rufus](https://rufus.ie)  
+- [Laamaa m8c Headless Display](https://github.com/laamaa/m8c)  
+- [Web based M8 Headless Display](https://m8.run)  
+- [ARMbianm8c](https://github.com/roterodamus/armbianm8c) (Operating System for the R36S/H game console running only M8C based on Armbian)  
+- [M8C 1.7.8 for ArkOs2.0](https://github.com/miotislucifugis/m8c_arkOs_4.0)  
+- [How to slice drumloops on M8 tracker](https://www.youtube.com/watch?v=pkkZmnVqLEg)
+- [Jack 3.5mm to 5pin MIDI DIN cable standards](https://midi.org/updated-how-to-make-your-own-3-5mm-mini-stereo-trs-to-midi-5-pin-din-cables)
 
 ## Final Notes
 
