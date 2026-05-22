@@ -41,8 +41,7 @@ The diagram below shows the most basic working setup for running M8 Headless on 
 ![M8Headless MIDI basic wiring diagram](https://github.com/smartin77/m8-headless-on-r36-game-consoles/blob/main/images/M8Headless-MIDI-basic.png)
 
 ## Connection Overview
-**1. R36S/H → USB Hub**
-
+**1. R36S/H → USB Hub**\
 Connect the USB-C/OTG port of the R36S/H to a simple USB hub.
 
 _**Important:**_
@@ -56,14 +55,11 @@ The R36S/H acts as:
 
 Internal M8 synth engines and samples are played back through the R36S/H audio output (3.5mm TRS jack).
 
-**2. Teensy 4.1 → USB Hub**
-
-The flashed Teensy 4.1 board running M8 Headless firmware is connected directly to the USB hub.
-
+**2. Teensy 4.1 → USB Hub**\
+The flashed Teensy 4.1 board running M8 Headless firmware is connected directly to the USB hub.\
 The Teensy board is the actual M8 hardware host running the tracker engine.
 
-**3. CME H4MIDI → USB Hub**
-
+**3. CME H4MIDI → USB Hub**\
 The CME H4MIDI is connected from its:
 
 USB-C device port\
@@ -77,8 +73,7 @@ This allows MIDI communication between:
 * USB MIDI devices
 * wireless WIDI devices
 
-**4. Powering H4MIDI (Mandatory)**
-
+**4. Powering H4MIDI (Mandatory)**\
 The CME H4MIDI must be externally powered using:
 
 9V-1A DC power adapter
