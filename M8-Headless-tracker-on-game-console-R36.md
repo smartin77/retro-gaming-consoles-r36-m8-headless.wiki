@@ -142,12 +142,11 @@ After starting `midi_connect` and launching M8 from the M8 folder, external MIDI
  > Because the CME H4MIDI is connected and recognized as a USB MIDI device/interface, all MIDI communication is routed through the USB MIDI port.
 
 After selecting 02USB, M8 Headless can transmit:
-
-notes
-MIDI CC
-clock
-transport
-program changes
+* notes
+* MIDI CC
+* clock
+* transport
+* program changes
 
 to external MIDI hardware connected through the H4MIDI interface.
 
