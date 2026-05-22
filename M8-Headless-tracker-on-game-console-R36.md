@@ -1,4 +1,4 @@
-This guide explains how to run M8 Headless on the R36S/H retro handheld using a Teensy 4.1 and CME H4MIDI interface with working external MIDI IN/OUT support.\
+This guide explains how to run M8 Headless on the R36S/H (RG351) retro handheld using a Teensy 4.1 and CME H4MIDI interface with working external MIDI IN/OUT support.\
 Since I own an Boyhom R36H (**H**orizontal) and have gone through the process of updating, configuring, and customizing it, I’d like to share my findings and knowledge gathered along the way. Most of guides you can find are moro focused on H36S (**S**traight) version of that console. There are few differences not only by design.
 
 This project is not intended to replace the original Dirtywave M8 hardware.\
