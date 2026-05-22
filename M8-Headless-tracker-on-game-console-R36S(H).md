@@ -145,3 +145,20 @@ midi_connect creates the required ALSA MIDI routing between:
 Without running this script, M8 Headless will not recognize the H4MIDI as an available USB MIDI host/interface, and external MIDI communication will not work properly.
 
 The script only needs to be started once after booting the system.
+
+## Final Notes
+
+The public M8 Headless release is an amazing opportunity to explore the unique M8 workflow using accessible hardware and experimental setups like the R36S/H.
+
+At the same time, it is important to remember that the original Dirtywave M8 Tracker hardware was designed and developed by Tim Lamb as a complete and highly optimized music production device.
+
+M8 Headless should be viewed mainly as:
+
+* an experimental platform
+* a learning tool
+* a workflow test environment
+* a portable alternative setup
+
+If you discover that the M8 workflow truly fits your creative process, please consider supporting the original creator by purchasing official M8 hardware from [Dirtywave](https://dirtywave.com/?utm_source=chatgpt.com).
+
+The original device provides the intended experience, polished hardware integration, official support, and helps support further development of the M8 ecosystem.
